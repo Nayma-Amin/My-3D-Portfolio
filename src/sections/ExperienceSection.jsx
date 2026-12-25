@@ -6,7 +6,6 @@ import gsap from 'gsap'
 import { useGSAP } from '@gsap/react'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import { Shimmering } from '../components/effects/Shimmer'
-import ImageLine from '../components/models/ImageLine'
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -29,23 +28,6 @@ const ExperienceSection = () => {
             });
         });
 
-        const timeline = sectionRef.current.querySelector('.timeline')
-
-        gsap.to(timeline, {
-            transformOrigin: "bottom bottom",
-            ease: "power1.inOut",
-            scrollTrigger: {
-                trigger: sectionRef.current.querySelector('.timeline'),
-                start: 'top center',
-                end: '70% center',
-                onUpdate: (self) => {
-                    gsap.to(timeline, {
-                        scaleY: 1 - self.progress,
-                        overwrite: true,
-                    })
-                }
-            }
-        })
     }, [])
     return (
         <section ref={sectionRef} id="experience" className="w-full md:mt-40 mt-20 section-padding xl:px-0">
@@ -55,9 +37,6 @@ const ExperienceSection = () => {
                     sub="My Professional Journey" />
 
                 <div className="mt-32 relative">
-                    <div className="absolute inset-0 z-10 pointer-events-none">
-                        <ImageLine />
-                    </div>
                     <div className="relative z-50 xl:space-y-32 space-y-10">
                         {experienceCards.map((card, index) => (
                             <div key={card.title} className="exp-card-wrapper relative">
@@ -65,16 +44,8 @@ const ExperienceSection = () => {
                                     <GlowCard card={{ ...card, imgP: card.imgPath }} index={index} variant="about" />
                                 </div>
 
-                                <div className="timeline-wrapper">
-                                    <div className="timeline" />
-                                    <div className="gradient-line" />
-                                </div>
-
                                 <div className="exp-right">
                                     <div className="expText">
-                                        <div className="absolute inset-0 -z-10 pointer-events-none">
-                                            <ImageLine />
-                                        </div>
                                         <div>
                                             <h1 className="font-semibold text-3xl">
                                                 <Shimmering>{card.title}</Shimmering>

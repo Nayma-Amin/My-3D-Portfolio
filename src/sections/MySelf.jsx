@@ -28,23 +28,6 @@ const MySelf = () => {
       });
     });
 
-    const timeline = sectionRef.current.querySelector(".timeline");
-
-    gsap.to(timeline, {
-      transformOrigin: "bottom bottom",
-      ease: "power1.inOut",
-      scrollTrigger: {
-        trigger: sectionRef.current.querySelector(".timeline"),
-        start: "top center",
-        end: "70% center",
-        onUpdate: (self) => {
-          gsap.to(timeline, {
-            scaleY: 1 - self.progress,
-            overwrite: true,
-          });
-        },
-      },
-    });
   }, []);
 
   return (
@@ -63,15 +46,10 @@ const MySelf = () => {
           </div>
           <div className="relative xl:space-y-32 space-y-10">
             {aboutCards.map((card, index) => (
-  <div key={card.title} className="exp-card-wrapper relative">
+  <div key={card.title} className="about-card-layout relative">
     <div className="exp-left">
       <GlowCard card={card} index={index} variant="about">
       </GlowCard>
-    </div>
-
-    <div className="timeline-wrapper">
-      <div className="timeline" />
-      <div className="gradient-line" />
     </div>
 
     <div className="exp-right">

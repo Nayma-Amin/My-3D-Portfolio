@@ -33,7 +33,7 @@ const tags = [
 ];
 
 const btItems = [
-  { value: 1, suffix: "+", context: "Years of Experience" },
+  { value: 2, suffix: "+", context: "Years of Experience" },
   { value: 12, suffix: "+", context: "Languages Learned" },
   { value: 10, suffix: "+", context: "Completed Projects" },
   { value: 90, suffix: "%", context: "Project Success Rate" },
@@ -239,21 +239,32 @@ const experienceCards = [
     title: "Executive, Jr. Flutter Developer",
     date: "February 2026 - Present",
     responsibilities: [
-      "Promoted in recognition of strong performance, mobile application development expertise, and exceptional client management skills.",
+      "Promoted in recognition of strong performance, application development expertise, and client management skills.",
       "Delivered 7+ cross-platform and scalable mobile applications for international clients.",
-      "Led 4+ mobile application development projects while managing timelines, code reviews, and clean MVC/MVVM architecture.",
-      "Collaborated with UI/UX, Backend, and SQA teams to strengthen the product experience.",
+      "Led 4+ mobile application projects, managing timelines, code reviews, and clean MVC/MVVM architecture while keeping clients updated.",
     ],
   },
   {
     review: "Anirix Studio · Remote",
     imgPath: "/images/as.png",
-    title: "Intern Flutter Developer",
-    date: "November 2026 - February 2026",
+    title: "Junior Flutter Developer",
+    date: "April 2025 - January 2026",
     responsibilities: [
-      "Performed quantitative and qualitative data analysis and research to support senior developers designing scalable systems.",
-      "Contributed to detailed project plans and helped strengthen client relationships.",
-      "Worked with senior developers to understand state management and clean mobile application development.",
+      "Designed systems and developed cross-platform mobile applications.",
+      "Worked closely with the senior development team.",
+      "Studied the network and security of production software.",
+      "Maintained an existing website and developed new features.",
+    ],
+  },
+  {
+    review: "ATI Limited · Hybrid",
+    imgPath: "/images/ati-limited.png",
+    title: "Junior Software Engineer",
+    date: "February 2024 - March 2025",
+    responsibilities: [
+      "Performed qualitative and quantitative data analysis.",
+      "Designed systems and developed cross-platform mobile applications in collaboration with senior developers.",
+      "Maintained software quality and security after production release.",
     ],
   },
 ];
